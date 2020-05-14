@@ -1,1 +1,3 @@
-Welcome to the scipy-cwt wiki!
+Welcome to the scipy-cwt wiki!  
+
+\m/
